@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harinya Vaastu Consultant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="lang-switch">
+        <button id="langBtn" class="pillbutton" onclick="toggleLanguage()">English</button>
+    </div>
+
+    <div class="logo-container">
+        <h1 id="main-title"></h1>
+       <img src="logo.png" alt="Harinya Vastu Logo" class="logo-img"> 
+    </div>
+    <p id="sub-title" 
+       data-en='Vaastu strength is important even for the luckiest person<br>Harinya Vastu Consultant helps you bring peace and wealth to your home'
+       data-te='ఎంతటి అదృష్ట మహర్జాతకుడికైనా వాస్తు బలం ముఖ్యం<br>మీ ఇంటికి శాంతి మరియు సంపద తీసుకురావడానికి హరిణ్య వాస్తు కన్సల్టెంట్ మీకు సహాయం చేస్తుంది'>
+        ఎంతటి అదృష్ట మహర్జాతకుడికైనా వాస్తు బలం ముఖ్యం<br>
+        మీ ఇంటికి శాంతి మరియు సంపద తీసుకురావడానికి హరిణ్య వాస్తు కన్సల్టెంట్ మీకు సహాయం చేస్తుంది
+    </p>
+</header>
+
+<nav>
+    <div class="logo" id="logo"
+        data-en="Harinya Vaasthu<span>Services</span>" 
+        data-te="హరిణ్య వాస్తు<span>సర్వీసెస్</span>">
+        హరిణ్య వాస్తు<span>సర్వీసెస్</span>
+    </div>
+    <div class="menu-toggle" onclick="toggleNav()">☰</div>
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebtn" onclick="toggleNav()">&times;</a>
+        <a href="#home" data-en="Home" data-te="హోమ్" onclick="toggleNav()">హోమ్</a>
+        <a href="#tips" data-en="Vaastu Tips" data-te="వాస్తు టిప్స్" onclick="toggleNav()">వాస్తు టిప్స్</a>
+        <a href="#gallery" data-en="Gallery" data-te="గ్యాలరీ" onclick="toggleNav()">గ్యాలరీ</a>
+        <a href="#contact" data-en="Contact" data-te="సంప్రదించండి" onclick="toggleNav()">సంప్రదించండి</a>
+    </div>
+</nav>
+
+<div class="main-content">
+    <section class="page active" id="home">
+    <div class="card hero-text">
+        <div class="hero-image-container">
+            <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=1000" style="width: 100%; border-radius: 15px; height: 300px; object-fit: cover;">
+        </div>
+    </div>
+</section>
+
+    <section class="page active" id="tips">
+        <div class="card tip-box">
+            <h3 data-en="Today's Vastu Suggestion:" data-te="నేటి వాస్తు సూచన:">నేటి వాస్తు సూచన:</h3>
+            <p id="tip-text" data-en="Loading..." data-te="లోడ్ అవుతోంది...">లోడ్ అవుతోంది...</p>
+            <button class="btn-primary" id="newTipBtn" data-en="See Another Tip" data-te="మరో టిప్ చూడండి">మరో టిప్ చూడండి</button>
+        </div>
+    </section>
+
+    <section class="main-article">
+        <h1 data-en="Suitable Sites | Different Shapes" data-te="అనువైన స్థలాలు | వివిధ ఆకారాలు">అనువైన స్థలాలు | వివిధ ఆకారాలు</h1>
+        <p data-en="Total Views: 220,121" data-te="మొత్తం వీక్షణలు: 220,121">మొత్తం వీక్షణలు: 220,121</p>
+        <hr>
+        <p data-en="Welcome to your information portal. Get very good information on square and rectangular sites." 
+           data-te="మీ సమాచార పోర్టల్‌కు స్వాగతం. చతురస్ర మరియు దీర్ఘచతురస్రాకార స్థలాల గురించి మంచి సమాచారాన్ని ఇక్కడ పొందండి.">
+           మీ సమాచార పోర్టల్‌కు స్వాగతం. చతురస్ర మరియు దీర్ఘచతురస్రాకార స్థలాల గురించి మంచి సమాచారాన్ని ఇక్కడ పొందండి.
+        </p>
+    </section>
+
+    <section class="page active" id="gallery">
+        <div class="card">
+            <h2 data-en="Our Gallery" data-te="మా గ్యాలరీ">మా గ్యాలరీ</h2>
+            <div class="drive-container">
+                <iframe src="https://drive.google.com/embeddedfolderview?id=1YUsx5yWaD96LwSCIl9srsPjs3bwBoim0#grid" 
+                        width="100%" height="280px" frameborder="0" class="drive-frame"></iframe>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer id="contact">
+    <p><a href="mailto:harinyavaasthu@gmail.com">harinyavaasthu@gmail.com</a></p>
+    <p data-en="&copy; 2026 Harinya Vaastu Consultant" data-te="&copy; 2026 హరిణ్య వాస్తు కన్సల్టెంట్">&copy; 2026 Harinya vaasthu consultancy</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
